@@ -72,15 +72,7 @@ The dataset contains patient admission and operational information including:
 Build interactive dashboard in Tableau using the cleaned data
 Tableau Public Dashboard :
 👇
-<div align="center">
-  <iframe 
-    src="https://public.tableau.com/views/InsuranceChargesAnalysisDashboard/InsuranceChargesAnalysisDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" 
-    width="1000" 
-    height="800">
-  </iframe>
-</div>
-
-[Open Dashboard in New Tab]([https://public.tableau.com/views/NamaDashboardKamu/Dashboard1](https://public.tableau.com/views/InsuranceChargesAnalysisDashboard/InsuranceChargesAnalysisDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))
+https://public.tableau.com/views/InsuranceChargesAnalysisDashboard/InsuranceChargesAnalysisDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 ---
 # 💼 Business Analysis

@@ -1,0 +1,5 @@
+risk_level,member_count,avg_charges,total_cost
+"Very High Risk",274,32050.23,8781763.52
+"High Risk",242,12860.92,3112341.83
+"Medium Risk",277,9798.61,2714213.93
+"Low Risk",545,5775.24,3147505.7

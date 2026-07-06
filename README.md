@@ -133,6 +133,7 @@ Two paths to high cost:
 
 ---
 ## 📂 Repository
+```text
 Insurance-Charges-Analysis/
 │
 ├── data/
@@ -153,8 +154,9 @@ Insurance-Charges-Analysis/
 │   └── Insurance Charges Analysis Dashboard.twb
 │
 ├── images/
-│   ├── dashboard_preview.png
+│   ├── dashboard_preview.jpg
 │   └── python_charts.jpg
 │
 ├── README.md
 └── LICENSE
+```

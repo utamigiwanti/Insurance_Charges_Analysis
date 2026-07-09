@@ -1,5 +1,8 @@
 # 🏥 Insurance Charges Analysis & Risk Segmentation
 
+<img width="649" height="639" alt="Insurance Charges Analysis Dashboard" src="https://github.com/user-attachments/assets/e990fe9c-2974-4d2f-825c-f4371ca9af46" />
+
+
 ## 📌 Project Overview
 This project analyzes the Medical Cost Personal Dataset to identify key drivers of insurance charges, segment customers by risk, and detect anomalies. 
 
@@ -25,14 +28,14 @@ This project aims to answer the following questions:
 
 ---
 
-## 📂 Dataset Information¶
+## 📂 Dataset Information
 Dataset
 Health Insurance Claims
 
 Source :
 https://www.kaggle.com/datasets/yash9439/health-insurance-claims/code
 
-Dataset Description¶
+Dataset Description
 The dataset contains patient admission and operational information including:
 
 | Column | Description |
